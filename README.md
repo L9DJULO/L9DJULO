@@ -1,5 +1,5 @@
 #  About Me:
- I’m studing at EPITA Paris <br> I’m currently learning Data science and ML<br> Ask me about any thing on my repos
+<br> I’m currently learning Data science and ML<br> Ask me about any thing on my repos
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
